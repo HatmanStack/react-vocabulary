@@ -14,8 +14,8 @@
     "@aws-sdk/lib-dynamodb": "^3.1185.0"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
     "aws-sdk-client-mock": "^4.1.0",
     "esbuild": "^0.28.2",
     "jest": "^30.5.2",
